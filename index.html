@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Corre Mazin</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="top-hud">
+      <div id="hud-hearts" aria-label="Vidas restantes"></div>
+      <div id="hud-controls">
+        <button type="button" class="hud-btn" id="btn-pause">Pausar</button>
+        <button type="button" class="hud-btn" id="btn-sound">Som: Ligado</button>
+        <button type="button" class="hud-btn" id="btn-reset-test">Reiniciar</button>
+      </div>
+    </div>
+
+    <div id="status-banner"></div>
+
+    <div id="corner-caption">
+      mazin está sentindo um incômodo na barriga. ajude-o a peidar fino.
+    </div>
+
+    <canvas id="scene-canvas"></canvas>
+
+    <div id="gauge-container">
+      <canvas id="gauge-canvas" width="380" height="146"></canvas>
+      <div id="gauge-hint">Toque / Clique / Espaço para soltar</div>
+    </div>
+
+    <div id="bottom-cta-wrap">
+      <button type="button" id="btn-main-cta">O trem chegou, continuar viagem ➡️</button>
+    </div>
+
+    <div id="modal-backdrop">
+      <div id="modal-box" class="modal-card"></div>
+    </div>
+
+    <section id="start-menu" class="active" aria-label="Menu inicial">
+      <div class="start-menu-card">
+        <p class="start-kicker">EDIÇÃO ESPECIAL</p>
+        <h1 class="start-title">Corre Mazin</h1>
+        <p class="start-desc">Ajude Mazin a enfrentar os obstáculos do dia-a-dia.</p>
+        <p class="start-credit">criado por tades</p>
+        <button type="button" id="btn-start-game" class="start-cta-btn">Iniciar jogo</button>
+      </div>
+    </section>
+  </div>
+
+  <script defer src="shared.js"></script>
+  <script defer src="phase1-vagao.js"></script>
+  <script defer src="phase2-escritorio.js"></script>
+  <script defer src="phase3-almoco.js"></script>
+  <script defer src="phase4-desfile.js"></script>
+  <script defer src="phase5-cruzeiro.js"></script>
+  <script defer src="phase-final-foto.js"></script>
+  <script defer src="main.js"></script>
+</body>
+</html>
